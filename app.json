@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "rmd_lab6",
+    "slug": "rmd_lab6",
+    "scheme": "rmdlab6",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {},
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": ["expo-router"],
+    "extra": {
+      "firebaseApiKey": "AIzaSyBxGV-6m2h-4aKy9RZnQIc7RYqcTnR6YdA",
+      "firebaseAuthDomain": "rmd-lab6-a4d87.firebaseapp.com",
+      "firebaseProjectId": "rmd-lab6-a4d87",
+      "firebaseStorageBucket": "rmd-lab6-a4d87.firebasestorage.app",
+      "firebaseMessagingSenderId": "816823290744",
+      "firebaseAppId": "1:816823290744:web:3e76da531c05094478968d"
+    }
+  }
+}

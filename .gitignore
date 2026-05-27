@@ -1,0 +1,8 @@
+.expo/
+node_modules/
+web-build/
+ios/
+android/
+*.log
+.DS_Store
+Thumbs.db
